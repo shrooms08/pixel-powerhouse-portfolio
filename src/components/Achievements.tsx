@@ -9,7 +9,7 @@ const achievements = [
     title: "1st Place",
     event: "dev.fun Championship",
     description: "Won first place for 'Who', a social-deduction impostor game.",
-    date: ">> YEAR <<",
+    date: "2025",
     highlight: true,
   },
   {
@@ -18,7 +18,7 @@ const achievements = [
     title: "3rd Place",
     event: "Superteam Nigeria Game Dev Bounty",
     description: "Placed 3rd for Mancala, an on-chain Mancala game with Honeycomb Protocol progression.",
-    date: ">> YEAR <<",
+    date: "2025",
     highlight: true,
   },
   {
@@ -27,7 +27,7 @@ const achievements = [
     title: "Honorable Mention",
     event: "Solana Indies Hackathon",
     description: "Recognized for '4ALL', a fast-paced endless vertical platformer.",
-    date: ">> YEAR <<",
+    date: "2025",
     highlight: false,
   },
 ];
